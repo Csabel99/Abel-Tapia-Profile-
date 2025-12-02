@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abel Tapia | Data Analyst & Developer</title>
+
+    <!-- Fonts: Space Grotesk for that "Data/Tech" feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="container nav-content">
+            <a href="#" class="logo">Abel.<span class="highlight">Data</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container reveal">
+            <h4 class="hero-intro">HELLO, I'M ABEL TAPIA</h4>
+            <h1>Transforming Data into <br> <span class="gradient-text">Business Intelligence.</span></h1>
+            <p>
+                Data Analytics Fellow & Mechanical Engineering Graduate. I combine analytical precision with modern web
+                development to build tools that solve real problems.
+                <br><br>
+                <em>Leveraging AI to build faster, smarter, and more efficient solutions.</em>
+            </p>
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">View Analytics Projects</a>
+                <a href="https://www.linkedin.com/in/abel-tapia23/" target="_blank" class="btn btn-outline">LinkedIn
+                    Profile</a>
+                <a href="Abel Tapia COOP Resume.pdf" target="_blank" class="btn btn-outline" id="resume-btn">My Resume</a>
+            </div>
+
+            <!-- Stats based on resume -->
+            <div class="stats-row">
+                <div class="stat-item">
+                    <h3>1.2M+</h3>
+                    <span>Records Analyzed</span>
+                </div>
+                <div class="stat-item">
+                    <h3>30%</h3>
+                    <span>Error Reduction</span>
+                </div>
+                <div class="stat-item">
+                    <h3>90%</h3>
+                    <span>Detection Accuracy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills / Tech Stack -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="reveal">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <!-- Data -->
+                <div class="skill-card reveal">
+                    <i class="ri-database-2-line icon-primary"></i>
+                    <h4>Data Analytics</h4>
+                    <p>SQL, Tableau, Excel (Pivot Tables), Google Sheets, Data Visualization.</p>
+                </div>
+                <!-- Dev -->
+                <div class="skill-card reveal delay-100">
+                    <i class="ri-code-s-slash-line icon-secondary"></i>
+                    <h4>Web Development</h4>
+                    <p>JavaScript, React, Node.js, HTML/CSS, Firebase.</p>
+                </div>
+                <!-- Cloud/AI -->
+                <div class="skill-card reveal delay-200">
+                    <i class="ri-cloud-line icon-accent"></i>
+                    <h4>Cloud & AI</h4>
+                    <p>Amazon Web Services (AWS), Google AI Essentials, Automated Workflows.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-alt">
+        <div class="container">
+            <h2 class="reveal mb-3">Featured Projects</h2>
+
+            <!-- Project 1: Beats by Dre (Data) -->
+            <div class="project-card reveal">
+                <div class="p-content">
+                    <div class="p-meta"><i class="ri-bar-chart-box-line"></i> Data Engineering</div>
+                    <h3>Consumer Behavior Analysis (Beats by Dre)</h3>
+                    <p class="p-desc">
+                        Engineered automated data pipelines to process customer behavior records. Built ML models to
+                        predict purchasing behaviors.
+                    </p>
+                    <div class="metric-box">
+                        <i class="ri-arrow-up-circle-fill"></i> Reduced processing time by 40% and improved campaign
+                        conversion rates by 10%.
+                    </div>
+                    <div class="p-tags">
+                        <span class="tag">Excel</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Data Pipelines</span>
+                    </div>
+                </div>
+                <div class="p-image img-beats">
+                    <i class="ri-headphone-line"></i>
+                </div>
+            </div>
+
+            <!-- Project 2: Heart Attack Analysis (Visualization) -->
+            <div class="project-card reveal">
+                <div class="p-content">
+                    <div class="p-meta"><i class="ri-heart-pulse-line"></i> Healthcare Analytics</div>
+                    <h3>Heart Attack Risk Analysis</h3>
+                    <p class="p-desc">
+                        Analyzed a dataset of 1,000+ patients to determine correlations between diet, alcohol
+                        consumption, and heart attack risks across age groups.
+                    </p>
+                    <div class="metric-box">
+                        <i class="ri-search-eye-line"></i> Identified critical risk factors in older demographics with
+                        poor diets vs. younger alcohol consumers.
+                    </div>
+                    <div class="p-tags">
+                        <span class="tag">Tableau</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Healthcare Data</span>
+                    </div>
+                </div>
+                <div class="p-image img-health">
+                    <i class="ri-pulse-line"></i>
+                </div>
+            </div>
+
+            <!-- Project 3: Cyber Scanner (Dev) -->
+            <div class="project-card reveal">
+                <div class="p-content">
+                    <div class="p-meta"><i class="ri-shield-check-line"></i> Web Security Tool</div>
+                    <h3>Cyber Scanner Platform</h3>
+                    <p class="p-desc">
+                        Developed a cybersecurity education platform and automated scanner. Used interactive JS
+                        animations to increase user engagement.
+                    </p>
+                    <div class="metric-box">
+                        <i class="ri-check-double-line"></i> Achieved 90% vulnerability detection accuracy across 6 test
+                        environments.
+                    </div>
+                    <div class="p-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">Cybersecurity</span>
+                    </div>
+                </div>
+                <div class="p-image img-cyber">
+                    <i class="ri-lock-password-line"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <h2 class="reveal mb-3">Career Trajectory</h2>
+            <div class="timeline reveal">
+
+                <!-- COOP -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="t-date">Dec 2025 (Current)</span>
+                    <h3>Data Analytics Fellow</h3>
+                    <p class="t-place">COOP Careers, New York</p>
+                    <p class="t-desc">Completing 200+ hours of intensive training in SQL, Tableau, and Excel to master
+                        data reporting structures.</p>
+                </div>
+
+                <!-- Beats -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="t-date">Feb 2025 - May 2025</span>
+                    <h3>Consumer Behavior & Market Analysis Intern</h3>
+                    <p class="t-place">Beats by Dre Externship</p>
+                    <p class="t-desc">Reduced data quality errors by 30% across 1.2 million records and built automated
+                        Excel pipelines.</p>
+                </div>
+
+                <!-- Tutor -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="t-date">Jan 2024 - May 2024</span>
+                    <h3>Computer Science Tutor</h3>
+                    <p class="t-place">Brooklyn College</p>
+                    <p class="t-desc">Led Java sessions for students, improving assignment completion by 25% through
+                        hands-on coding challenges.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-padding">
+        <div class="container reveal">
+            <div class="contact-box">
+                <h2>Ready to Analyze & Build?</h2>
+                <p class="contact-sub">
+                    I am currently open to Data Analyst and Web Development roles in New York City.
+                </p>
+                <div class="contact-btns">
+                    <a href="mailto:tapia.abel23@gmail.com" class="btn btn-primary">
+                        <i class="ri-mail-send-line"></i> tapia.abel23@gmail.com
+                    </a>
+                    <a href="https://www.linkedin.com/in/abel-tapia23/" target="_blank" class="btn btn-outline">
+                        <i class="ri-linkedin-box-fill"></i> LinkedIn
+                    </a>
+                </div>
+                <p class="footer-note">
+                    Built by Abel Tapia using AI-Assisted Workflows.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link to JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
